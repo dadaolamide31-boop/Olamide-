@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ola's baking portfolio — artisan baker who crafts beautiful, delicious, and heartfelt baked goods." />
+    <title>Ola | Artisan Baker & Pastry Chef</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <header id="site-header">
+        <div class="container header-inner">
+            <div class="logo">🧁 Ola Bakes</div>
+            <nav class="nav-desktop" aria-label="Main navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Creations</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button id="hamburger-btn" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
+                aria-controls="mobile-nav">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+        <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile navigation" hidden>
+            <div class="container">
+                <a href="#home" class="nav-link mobile-link">Home</a>
+                <a href="#about" class="nav-link mobile-link">About</a>
+                <a href="#projects" class="nav-link mobile-link">Creations</a>
+                <a href="#contact" class="nav-link mobile-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <p class="hero-eyebrow">Welcome to my bakery</p>
+            <h1 class="hero-title">Hi, I'm Ola 👩‍🍳</h1>
+            <p class="hero-subtitle">I bake with love, butter, and a pinch of magic.</p>
+            <a href="#projects" class="hero-cta">See My Creations</a>
+        </div>
+    </section>
+
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-intro">
+                <p>
+                    I'm Ola — a passionate artisan baker based in Lagos, Nigeria. From pillowy sourdough loaves
+                    to intricately decorated celebration cakes, every item I bake is crafted with patience,
+                    quality ingredients, and a whole lot of heart. Baking is more than a craft for me;
+                    it's how I bring people together.
+                </p>
+            </div>
+
+            <!-- Baking Specialty Cards -->
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <span class="skill-emoji">🍞</span>
+                    </div>
+                    <h3>Artisan Breads</h3>
+                    <p>Sourdough, focaccia & rustic loaves baked fresh daily with long-ferment techniques</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <span class="skill-emoji">🎂</span>
+                    </div>
+                    <h3>Celebration Cakes</h3>
+                    <p>Custom-designed layer cakes for weddings, birthdays & every sweet occasion</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <span class="skill-emoji">🥐</span>
+                    </div>
+                    <h3>French Pastries</h3>
+                    <p>Buttery croissants, éclairs, macarons & pain au chocolat made from scratch</p>
+                </div>
+
+            </div>
+
+            <!-- Baking Tips Section -->
+            <div class="baking-tips">
+                <h3 class="tips-title">My Baking Philosophy</h3>
+                <div class="tips-grid">
+                    <div class="tip-item">
+                        <span class="tip-icon">🌾</span>
+                        <p><strong>Quality Ingredients</strong> — I source locally milled flour and farm-fresh eggs wherever possible.</p>
+                    </div>
+                    <div class="tip-item">
+                        <span class="tip-icon">⏱️</span>
+                        <p><strong>Patience Matters</strong> — Good dough cannot be rushed. I let breads proof slowly for deeper flavour.</p>
+                    </div>
+                    <div class="tip-item">
+                        <span class="tip-icon">❤️</span>
+                        <p><strong>Made with Love</strong> — Every loaf and cake is baked as if it's going to someone I care about.</p>
+                    </div>
+                    <div class="tip-item">
+                        <span class="tip-icon">🔬</span>
+                        <p><strong>Precision & Science</strong> — Baking is a science. I weigh every ingredient for consistent, perfect results.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Creations</h2>
+            <p class="section-subtitle">
+                A taste of what comes out of my kitchen — from golden sourdough loaves
+                to show-stopping celebration cakes. Every bite tells a story.
+            </p>
+            <div class="projects-grid" id="projects-grid">
+                <!-- Cards inserted by script.js -->
+            </div>
+        </div>
+    </section>
+
+
+    <footer id="contact">
+        <div class="container footer-inner">
+
+            <h2 class="footer-title">Let's Bake Together 🍰</h2>
+            <p class="footer-subtitle">Custom orders, collaborations, or just want to say hi? Reach out!</p>
+
+            <div class="social-links">
+                <a href="#" class="social-btn" aria-label="Visit my Instagram">
+                    <span class="social-emoji">📸</span>
+                </a>
+                <a href="#" class="social-btn" aria-label="Connect on Facebook">
+                    <span class="social-emoji">👥</span>
+                </a>
+                <a href="#" class="social-btn" aria-label="Watch on YouTube">
+                    <span class="social-emoji">🎬</span>
+                </a>
+                <a href="mailto:ola@example.com" class="social-btn" aria-label="Send Ola an email">
+                    <span class="social-emoji">✉️</span>
+                </a>
+            </div>
+
+            <p class="footer-copy" id="footer-copy"></p>
+
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
